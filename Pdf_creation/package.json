@@ -1,0 +1,16 @@
+{
+  "name": "pdf_creation",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.21.2",
+    "pdfkit": "^0.16.0"
+  }
+}

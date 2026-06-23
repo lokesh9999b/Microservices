@@ -1,0 +1,46 @@
+# Ignore node_modules for each service
+node_modules/
+**/node_modules/
+
+# Node logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.*
+
+# Build output
+dist/
+build/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Services directories
+clientServer/node_modules/
+createNote/node_modules/
+dashboard/node_modules/
+Pdf_creation/node_modules/
+
+# Ignore runtime and build artifacts inside services
+dashboard/build/
+Pdf_creation/build/
+clientServer/dist/
+createNote/dist/
